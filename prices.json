@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:24+09:00",
+  "generatedAt": "2026-12-11T07:32+09:00",
   "okCount": 13,
   "total": 19,
   "items": [
@@ -151,42 +151,42 @@
       "kind": "fund",
       "name": "eMAXIS Slim 先進国株式(除く日本)",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "code": "8741",
       "kind": "fund",
       "name": "eMAXIS Slim 米国株式(S&P500)",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "code": "8747",
       "kind": "fund",
       "name": "iFreeNEXT FANG+インデックス",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "code": "8759",
       "kind": "fund",
       "name": "iFreeレバレッジ NASDAQ100",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "code": "8782",
       "kind": "fund",
       "name": "eMAXIS Slim 全世界株式(オール・カントリー)",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "code": "9105",
       "kind": "fund",
       "name": "iFreeレバレッジ FANG+",
       "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ]
 }
