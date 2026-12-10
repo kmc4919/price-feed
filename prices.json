@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-12-11T07:24+09:00",
+  "okCount": 13,
+  "total": 19,
+  "items": [
+    {
+      "code": "2914",
+      "kind": "stock",
+      "name": "JT",
+      "price": 6090.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 6088.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "4055",
+      "kind": "stock",
+      "name": "ティアンドエスグループ",
+      "price": 1173.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 1210.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "4502",
+      "kind": "stock",
+      "name": "武田薬品",
+      "price": 7207.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 7394.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "4755",
+      "kind": "stock",
+      "name": "楽天グループ",
+      "price": 550.5,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 520.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "7453",
+      "kind": "stock",
+      "name": "良品計画",
+      "price": 4900.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 4699.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "7936",
+      "kind": "stock",
+      "name": "アシックス",
+      "price": 4344.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 4141.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8058",
+      "kind": "stock",
+      "name": "三菱商事",
+      "price": 5282.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 5335.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8306",
+      "kind": "stock",
+      "name": "三菱UFJ",
+      "price": 3184.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 3271.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8316",
+      "kind": "stock",
+      "name": "三井住友FG",
+      "price": 3055.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 3125.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8591",
+      "kind": "stock",
+      "name": "オリックス",
+      "price": 5350.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 5458.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8593",
+      "kind": "stock",
+      "name": "三菱HCキャピタル",
+      "price": 1270.5,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 1267.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "9101",
+      "kind": "stock",
+      "name": "日本郵船",
+      "price": 6862.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 6923.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "9433",
+      "kind": "stock",
+      "name": "KDDI",
+      "price": 2825.0,
+      "asOf": "2026-12-10T15:30+09:00",
+      "final": true,
+      "previousClose": 2802.0,
+      "source": "yahoo-chart",
+      "ok": true
+    },
+    {
+      "code": "8727",
+      "kind": "fund",
+      "name": "eMAXIS Slim 先進国株式(除く日本)",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "8741",
+      "kind": "fund",
+      "name": "eMAXIS Slim 米国株式(S&P500)",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "8747",
+      "kind": "fund",
+      "name": "iFreeNEXT FANG+インデックス",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "8759",
+      "kind": "fund",
+      "name": "iFreeレバレッジ NASDAQ100",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "8782",
+      "kind": "fund",
+      "name": "eMAXIS Slim 全世界株式(オール・カントリー)",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "9105",
+      "kind": "fund",
+      "name": "iFreeレバレッジ FANG+",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  ]
+}
