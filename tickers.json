@@ -1,0 +1,21 @@
+[
+  {"code": "2914", "kind": "stock", "name": "JT"},
+  {"code": "4055", "kind": "stock", "name": "ティアンドエスグループ"},
+  {"code": "4502", "kind": "stock", "name": "武田薬品"},
+  {"code": "4755", "kind": "stock", "name": "楽天グループ"},
+  {"code": "7453", "kind": "stock", "name": "良品計画"},
+  {"code": "7936", "kind": "stock", "name": "アシックス"},
+  {"code": "8058", "kind": "stock", "name": "三菱商事"},
+  {"code": "8306", "kind": "stock", "name": "三菱UFJ"},
+  {"code": "8316", "kind": "stock", "name": "三井住友FG"},
+  {"code": "8591", "kind": "stock", "name": "オリックス"},
+  {"code": "8593", "kind": "stock", "name": "三菱HCキャピタル"},
+  {"code": "9101", "kind": "stock", "name": "日本郵船"},
+  {"code": "9433", "kind": "stock", "name": "KDDI"},
+  {"code": "8727", "kind": "fund", "fundCode": "03319172", "name": "eMAXIS Slim 先進国株式(除く日本)"},
+  {"code": "8741", "kind": "fund", "fundCode": "03311187", "name": "eMAXIS Slim 米国株式(S&P500)"},
+  {"code": "8747", "kind": "fund", "fundCode": "04311181", "name": "iFreeNEXT FANG+インデックス"},
+  {"code": "8759", "kind": "fund", "fundCode": "0431218A", "name": "iFreeレバレッジ NASDAQ100"},
+  {"code": "8782", "kind": "fund", "fundCode": "0331418A", "name": "eMAXIS Slim 全世界株式(オール・カントリー)"},
+  {"code": "9105", "kind": "fund", "fundCode": "04314208", "name": "iFreeレバレッジ FANG+"}
+]
