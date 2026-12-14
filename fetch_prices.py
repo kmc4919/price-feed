@@ -2,7 +2,7 @@
 """tickers.json の銘柄の価格を取得して prices.json に書く。
 
 - 株: Yahoo Finance のチャートAPI(銘柄コードに .T を付けた形)。市場時間中は遅延つきの現在値、閉場後は終値。
-- 投信: Yahoo Finance のチャートAPI(ファンドコードに .T を付けた形)から基準価額を読む。
+- 投信: ウエルスアドバイザー(Yahoo!ファイナンスの投信情報提供元)のファンドページから基準価額を読む。
 個人用の低頻度の取得を想定しています。各サービスの利用規約を確認のうえで使ってください。
 失敗した銘柄は ok=false と error を残します(古い値を新しい日付で書くことはしません)。
 """
@@ -52,8 +52,26 @@ def fetch_stock(code):
 
 
 def fetch_fund(fund_code):
-    # マネックスはGitHub Actionsからのアクセスを403で拒否するため、Yahoo Financeを使う
-    return fetch_yahoo(f"{fund_code}.T", is_fund=True)
+    # Yahoo Finance のチャートAPIには日本の投信シンボルが無く404になるため、
+    # Yahoo!ファイナンスの投信情報提供元であるウエルスアドバイザーの
+    # ファンドページ(ファンドコードで引ける)から基準価額と基準日を読む。
+    # マネックスはGitHub Actionsからのアクセスを403で拒否する。
+    # 大和アセットマネジメント公式サイトは2026-10-30から停止中のため使えない。
+    url = f"https://apl.wealthadvisor.jp/webasp/yahoo-fund/fund/cht/cht_{fund_code}.html"
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        page = r.read().decode("shift_jis", "replace")
+    date_m = re.search(r"基準日：(\d{4})年(\d{1,2})月(\d{1,2})日", page)
+    price_m = re.search(r"<th>基準価額</th>.*?<td>([\d,]+)<span", page, re.S)
+    if not date_m or not price_m:
+        raise ValueError("基準価額または基準日がページに見つかりません")
+    as_of = dt.date(int(date_m.group(1)), int(date_m.group(2)), int(date_m.group(3)))
+    return {
+        "price": to_int(price_m.group(1)),
+        "asOf": as_of.isoformat(),
+        "final": True,
+        "source": "wealthadvisor",
+    }
 
 
 def to_int(s):
