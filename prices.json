@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:24+09:00",
+  "generatedAt": "2026-12-23T01:18+09:00",
   "okCount": 19,
   "total": 19,
   "items": [
@@ -150,8 +150,8 @@
       "code": "8727",
       "kind": "fund",
       "name": "eMAXIS Slim 先進国株式(除く日本)",
-      "price": 44077.0,
-      "asOf": "2026-12-21",
+      "price": 44358.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
@@ -160,8 +160,8 @@
       "code": "8741",
       "kind": "fund",
       "name": "eMAXIS Slim 米国株式(S&P500)",
-      "price": 43584.0,
-      "asOf": "2026-12-21",
+      "price": 43855.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
@@ -170,8 +170,8 @@
       "code": "8747",
       "kind": "fund",
       "name": "iFreeNEXT FANG+インデックス",
-      "price": 95602.0,
-      "asOf": "2026-12-21",
+      "price": 96945.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
@@ -180,8 +180,8 @@
       "code": "8759",
       "kind": "fund",
       "name": "iFreeレバレッジ NASDAQ100",
-      "price": 60016.0,
-      "asOf": "2026-12-21",
+      "price": 60264.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
@@ -190,8 +190,8 @@
       "code": "8782",
       "kind": "fund",
       "name": "eMAXIS Slim 全世界株式(オール・カントリー)",
-      "price": 36564.0,
-      "asOf": "2026-12-21",
+      "price": 36835.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
@@ -200,8 +200,8 @@
       "code": "9105",
       "kind": "fund",
       "name": "iFreeレバレッジ FANG+",
-      "price": 38828.0,
-      "asOf": "2026-12-21",
+      "price": 39894.0,
+      "asOf": "2026-12-22",
       "final": true,
       "source": "wealthadvisor",
       "ok": true
